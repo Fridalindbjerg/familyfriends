@@ -20,7 +20,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body className="max-w-lg">
         <header className="m-4 flex justify-between font-semibold">
           <p>FamilyFriends</p>
           <FaRegBell size={20} />
